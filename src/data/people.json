@@ -90,6 +90,11 @@
     },
     {
       "rank": "Sgt",
+      "name": "S Okon",
+      "image": "cpl-s-okon.webp"
+    },
+    {
+      "rank": "Sgt",
       "name": "T Tyrell",
       "image": "sgt-t-tyrell.webp"
     },
@@ -117,11 +122,6 @@
       "rank": "Cpl",
       "name": "S Dowdican",
       "image": "cpl-s-dowdican.webp"
-    },
-    {
-      "rank": "Cpl",
-      "name": "S Okon",
-      "image": "cpl-s-okon.webp"
     },
     {
       "rank": "Cpl",
